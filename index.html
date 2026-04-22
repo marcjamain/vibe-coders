@@ -219,6 +219,7 @@
     text-align:center;
   }
   .portrait .mono-id strong{ display:block; color:var(--ink); font-size:14px; margin-bottom:6px; letter-spacing:.2em;}
+  .portrait .pframe img{ width:100%; height:100%; object-fit:cover; display:block; }
   .portrait .caveat{
     position:absolute; bottom:14px; right: 18px;
     font-family: var(--font-hand);
@@ -714,13 +715,9 @@ function Author({lang}){
           <div className="portrait">
             <div className="stripes"/>
             <span className="tape"/>
-            <span className="plabel">Portrait · à venir</span>
+            <span className="plabel">Portrait · Marc Jamain</span>
             <div className="pframe">
-              <div className="mono-id">
-                <strong>MARC JAMAIN</strong>
-                drop photo here<br/>
-                (1080 × 1350, noir &amp; blanc)
-              </div>
+              <img src="public/marc.png" alt="Marc Jamain"/>
             </div>
             <span className="caveat">— by Marc</span>
           </div>
